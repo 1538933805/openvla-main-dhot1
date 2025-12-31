@@ -1,0 +1,115 @@
+# ============================================================================
+# OpenVLA .venv 环境配置文件
+# 生成日期: 2025-12-31
+# Python版本: 3.10
+# ============================================================================
+# 
+# 使用方法 (UV):
+#   1. 创建虚拟环境: uv venv .venv --python 3.10
+#   2. 激活环境: .venv\Scripts\activate (Windows) 或 source .venv/bin/activate (Linux)
+#   3. 先安装PyTorch (CUDA 12.1):
+#      uv pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121
+#   4. 安装其他依赖:
+#      uv pip install -r requirements_venv.txt
+#
+# 使用方法 (pip):
+#   1. 创建虚拟环境: python -m venv .venv
+#   2. 激活环境
+#   3. pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121
+#   4. pip install -r requirements_venv.txt
+#
+# ============================================================================
+
+[project]
+name = "openvla-venv"
+version = "1.0.0"
+description = "OpenVLA fine-tuning environment"
+requires-python = ">=3.10,<3.11"
+
+# 核心依赖（不含PyTorch，需单独安装）
+dependencies = [
+    # === Deep Learning Frameworks ===
+    "tensorflow==2.15.0",
+    "tensorflow-datasets==4.9.8",
+    "tensorflow-graphics==2021.12.3",
+    
+    # === Hugging Face ===
+    "transformers==4.40.1",
+    "accelerate==1.6.0",
+    "peft==0.11.1",
+    "huggingface-hub>=0.36.0",
+    "safetensors>=0.5.3",
+    "tokenizers>=0.19.1",
+    
+    # === Vision ===
+    "timm==0.9.10",
+    "diffusers>=0.33.1",
+    "pillow>=11.0.0",
+    
+    # === Data Processing ===
+    "numpy>=1.26.4",
+    "pandas>=2.3.3",
+    "scipy>=1.15.2",
+    "einops>=0.8.1",
+    
+    # === RLDS / TFRecords ===
+    "dlimp @ git+https://github.com/moojink/dlimp_openvla",
+    "array-record>=0.4.1",
+    
+    # === Visualization ===
+    "matplotlib>=3.10.1",
+    "imageio>=2.37.0",
+    
+    # === Configuration ===
+    "draccus>=0.8.0",
+    "pyyaml>=6.0.2",
+    
+    # === Logging ===
+    "wandb>=0.19.9",
+    "tqdm>=4.67.1",
+    "rich>=14.0.0",
+    
+    # === API Server ===
+    "fastapi>=0.115.12",
+    "uvicorn>=0.34.0",
+    
+    # === Jupyter ===
+    "ipykernel>=6.29.5",
+    "ipython>=8.36.0",
+]
+
+[project.optional-dependencies]
+# 开发依赖
+dev = [
+    "pytest",
+    "black",
+    "isort",
+]
+
+# ============================================================================
+# PyTorch 安装说明（需要单独安装）
+# ============================================================================
+# PyTorch CUDA 12.1:
+#   pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu121
+#
+# PyTorch CUDA 11.8:
+#   pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cu118
+#
+# PyTorch CPU only:
+#   pip install torch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 --index-url https://download.pytorch.org/whl/cpu
+# ============================================================================
+
+[tool.uv]
+# UV 特定配置
+index-url = "https://pypi.org/simple"
+
+[tool.uv.sources]
+# PyTorch 需要从特定源安装
+torch = { index = "pytorch-cu121" }
+torchvision = { index = "pytorch-cu121" }
+torchaudio = { index = "pytorch-cu121" }
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true

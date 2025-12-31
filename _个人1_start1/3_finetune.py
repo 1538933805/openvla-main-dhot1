@@ -134,6 +134,12 @@ class TrainingLogger:
             writer = csv.DictWriter(f, fieldnames=self.fieldnames)
             writer.writerow(log_entry)
     
+    def get_last_step(self) -> int:
+        """获取最后一步的step数，用于自动resume"""
+        if not self.logs:
+            return 0
+        return self.logs[-1]["step"]
+    
     def get_summary(self) -> str:
         """获取训练摘要"""
         if not self.logs:
@@ -311,9 +317,12 @@ class FinetuneConfig:
     #   - "auto": 自动从run_dir/lora_adapter加载（如果存在）
     #   - "path/to/lora_adapter": 指定LoRA适配器路径
     # resume_step: 恢复训练的起始步数（用于日志和保存）
+    #   - -1 或 "auto": 自动从CSV日志读取最后的step
+    #   - 0: 从头开始计数
+    #   - N (正整数): 从第N步开始
     # ==================================================================================
     resume_from_checkpoint: Optional[str] = "auto"                  # None/"auto"/具体路径
-    resume_step: int = 0                                            # 从第几步开始（用于断点续训的计数）
+    resume_step: int = -1                                           # -1=自动从CSV读取, 0=从头, N=指定步数
 
     # LoRA Arguments
     use_lora: bool = True                                           # Whether to use LoRA fine-tuning
@@ -422,6 +431,9 @@ def finetune(cfg: FinetuneConfig) -> None:
         vla = vla.to(device_id)
 
     # [LoRA] Wrap Model w/ PEFT `LoraConfig` =>> by default we set `target_modules=all-linear`
+    # 用于追踪是否实际加载了已有的LoRA（用于CSV日志的resume判断）
+    actually_resumed_from_lora = False
+    
     if cfg.use_lora:
         # 检查是否需要从checkpoint恢复
         resume_path = None
@@ -441,7 +453,8 @@ def finetune(cfg: FinetuneConfig) -> None:
             # 从已有的LoRA checkpoint恢复
             print(f"[Resume] Loading LoRA weights from: {resume_path}")
             vla = PeftModel.from_pretrained(vla, resume_path, is_trainable=True)
-            print(f"[Resume] Successfully loaded LoRA adapter, continuing from step {cfg.resume_step}")
+            actually_resumed_from_lora = True  # 标记实际加载了LoRA
+            print(f"[Resume] Successfully loaded LoRA adapter (step will be auto-detected from CSV)")
         else:
             # 从头开始训练，创建新的LoRA配置
             print("[Train] Starting fresh LoRA training...")
@@ -519,9 +532,24 @@ def finetune(cfg: FinetuneConfig) -> None:
 
     # Initialize CSV Logger (支持断点续训)
     csv_logger = None
+    start_step = cfg.resume_step  # 默认使用配置中的值
+    
     if is_main_process:
-        resume_training = cfg.resume_from_checkpoint is not None and cfg.resume_step > 0
+        # 修复：使用actually_resumed_from_lora判断是否真的加载了LoRA，而不是只看resume_step
+        resume_training = actually_resumed_from_lora or (cfg.resume_from_checkpoint is not None and cfg.resume_step > 0)
         csv_logger = TrainingLogger(run_dir, resume=resume_training)
+        
+        # 自动设置resume_step：当resume_step=-1时，从CSV日志读取最后的step
+        if cfg.resume_step < 0 and actually_resumed_from_lora:
+            last_step = csv_logger.get_last_step()
+            if last_step > 0:
+                start_step = last_step
+                print(f"[Resume] Auto-detected last step from CSV: {start_step}")
+            else:
+                start_step = 0
+                print(f"[Resume] No previous steps found in CSV, starting from 0")
+        elif cfg.resume_step >= 0:
+            start_step = cfg.resume_step
 
     # Deque to store recent train metrics (used for computing smoothened metrics for gradient accumulation)
     recent_losses = deque(maxlen=cfg.grad_accumulation_steps)
@@ -529,10 +557,6 @@ def finetune(cfg: FinetuneConfig) -> None:
     recent_l1_losses = deque(maxlen=cfg.grad_accumulation_steps)
 
     # Train!
-    # 计算实际的起始步数（用于断点续训）
-    start_step = cfg.resume_step
-    actual_max_steps = cfg.max_steps - start_step
-    
     print(f"\n{'='*60}")
     print(f"Training Configuration:")
     print(f"  - Start step: {start_step}")

@@ -1,0 +1,12 @@
+﻿python :   File "d:\0_Projects_2025\_1_openvla-oft\openvla-main\_个人1_start1\3_tfrecord_utils.py", 
+line 126
+所在位置 行:1 字符: 29
++ ... penvla-oft; python "d:\0_Projects_2025\_1_openvla-oft\openvla-main\_个 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "d:\0_Pr...s.py", line 126:String) [], Remote 
+   Exception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    \ufffd?VLAExample 转换\ufffd?TFRecord Example
+    ^
+SyntaxError: invalid character '\ufffd' (U+FFFD)

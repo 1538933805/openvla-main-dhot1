@@ -1,0 +1,221 @@
+================================================================================
+                    GitHub 上传指南 (openvla-main-dhot1)
+================================================================================
+
+仓库地址: https://github.com/1538933805/openvla-main-dhot1
+
+================================================================================
+一、首次上传 (已完成)
+================================================================================
+
+1. 初始化git仓库:
+   git init
+
+2. 添加远程仓库:
+   git remote add origin https://github.com/1538933805/openvla-main-dhot1.git
+
+3. 添加文件到暂存区:
+   git add .
+
+4. 提交到本地仓库:
+   git commit -m "Initial commit: OpenVLA fine-tuning project"
+
+5. 推送到GitHub:
+   git branch -M main
+   git push -u origin main
+
+
+================================================================================
+二、日常更新 (最常用)
+================================================================================
+
+【方法1: 一键更新所有改动】
+--------------------------------------------------
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git add .
+git commit -m "更新说明"
+git push
+
+【方法2: 更新指定文件】
+--------------------------------------------------
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git add 文件路径1 文件路径2
+git commit -m "更新说明"
+git push
+
+【示例: 更新训练脚本和日志】
+--------------------------------------------------
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git add _个人1_start1/3_finetune.py
+git add "_个人1_start1/_日志/"
+git commit -m "更新训练脚本，添加CSV日志功能"
+git push
+
+
+================================================================================
+三、常用Git命令
+================================================================================
+
+【查看状态】
+git status                    # 查看当前改动状态
+git status --short            # 简洁模式
+git diff                      # 查看具体改动内容
+
+【查看日志】
+git log --oneline             # 查看提交历史(简洁)
+git log --oneline -10         # 只看最近10条
+
+【撤销操作】
+git checkout -- 文件名        # 撤销未暂存的文件改动
+git reset HEAD 文件名         # 取消已暂存的文件
+git reset --soft HEAD~1       # 撤销最近一次commit(保留改动)
+git reset --hard HEAD~1       # 撤销最近一次commit(丢弃改动) ⚠️危险
+
+【分支操作】
+git branch                    # 查看分支
+git branch 新分支名           # 创建分支
+git checkout 分支名           # 切换分支
+git merge 分支名              # 合并分支
+
+【远程操作】
+git remote -v                 # 查看远程仓库
+git pull                      # 拉取远程更新
+git fetch                     # 获取远程信息(不合并)
+
+
+================================================================================
+四、.gitignore 已排除的文件
+================================================================================
+
+以下文件/文件夹不会被上传到GitHub:
+
+【敏感文件】
+- .hf_token                   # HuggingFace token
+- .wandb_api_key              # WandB API key
+- .*_token                    # 所有token文件
+- .*api_key                   # 所有API key文件
+- credentials*, secrets*      # 凭证文件
+
+【大型模型文件】
+- *.bin, *.safetensors        # 模型权重
+- *.pt, *.pth, *.ckpt         # PyTorch checkpoint
+- *.h5, *.hdf5                # HDF5文件
+
+【数据集文件】
+- _datasets/                  # 数据集目录
+- *.tfrecord, *.tfrecord-*    # TensorFlow数据集
+- *.npy, *.npz                # NumPy数组
+- *.pkl, *.pickle             # Pickle文件
+
+【训练输出】
+- runs/*/adapter-tmp/         # 临时适配器目录
+- runs/*/lora_adapter/*.safetensors  # LoRA权重
+- runs/*_chkpt/               # checkpoint目录
+
+【其他】
+- __pycache__/                # Python缓存
+- .cache/, huggingface/       # 缓存目录
+- flash-attention/            # 编译文件
+- wandb/                      # WandB日志
+
+
+================================================================================
+五、提交信息规范 (建议)
+================================================================================
+
+格式: <类型>: <简短描述>
+
+类型:
+- feat:     新功能
+- fix:      修复bug
+- docs:     文档更新
+- style:    代码格式调整
+- refactor: 代码重构
+- test:     测试相关
+- chore:    其他杂项
+
+示例:
+git commit -m "feat: 添加CSV日志记录功能"
+git commit -m "fix: 修复LoRA推理时unnorm_key错误"
+git commit -m "docs: 更新训练日志"
+git commit -m "refactor: 重构数据集加载逻辑"
+
+
+================================================================================
+六、常见问题
+================================================================================
+
+【问题1: push被拒绝 (rejected)】
+原因: 远程有更新，本地落后
+解决: 
+git pull --rebase
+git push
+
+【问题2: 冲突 (conflict)】
+解决:
+1. git pull
+2. 手动编辑冲突文件，删除 <<<<<<, =======, >>>>>> 标记
+3. git add .
+4. git commit -m "resolve conflict"
+5. git push
+
+【问题3: 误提交了大文件】
+解决:
+git rm --cached 文件名
+git commit -m "remove large file"
+git push
+
+【问题4: 想要忽略已追踪的文件】
+解决:
+git rm --cached 文件名
+# 然后在.gitignore中添加该文件
+git commit -m "stop tracking file"
+git push
+
+【问题5: 提交信息写错了】
+解决 (仅限最近一次commit):
+git commit --amend -m "新的提交信息"
+git push -f    # ⚠️ 强制推送，谨慎使用
+
+
+================================================================================
+七、快速复制命令
+================================================================================
+
+【日常更新 - 复制这段】
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git add .
+git commit -m "更新: 简要说明"
+git push
+
+【只更新代码文件】
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git add *.py *.md *.json *.txt
+git add _个人1_start1/
+git add prismatic/
+git commit -m "更新代码"
+git push
+
+【查看改动后再提交】
+cd D:\0_Projects_2025\_1_openvla-oft\openvla-main
+git status
+git diff --stat
+git add .
+git commit -m "更新说明"
+git push
+
+
+================================================================================
+八、GitHub网页端操作
+================================================================================
+
+1. 查看代码: https://github.com/1538933805/openvla-main-dhot1
+2. 下载ZIP: Code按钮 -> Download ZIP
+3. 查看提交历史: Commits
+4. 创建Release: Releases -> Create a new release
+5. 设置仓库: Settings
+
+
+================================================================================
+                            Last Updated: 2025-12-31
+================================================================================

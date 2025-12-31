@@ -1,0 +1,568 @@
+<!DOCTYPE html><html><head>
+      <title>README</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lenovo\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.18\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="openvla-an-open-source-vision-language-action-model">OpenVLA: An Open-Source Vision-Language-Action Model </h1>
+<p><a href="https://arxiv.org/abs/2406.09246"><img src="https://img.shields.io/badge/arXiv-2406.09246-df2a2a.svg?style=for-the-badge" alt="arXiv"></a><br>
+<a href="https://huggingface.co/openvla/openvla-7b"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Models-yellow?style=for-the-badge" alt="HF Models"></a><br>
+<a href="https://pytorch.org/get-started/locally/"><img src="https://img.shields.io/badge/PyTorch-2.2.0-EE4C2C.svg?style=for-the-badge&amp;logo=pytorch" alt="PyTorch"></a><br>
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10-blue?style=for-the-badge" alt="Python"></a><br>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/TRI-ML/prismatic-vlms?style=for-the-badge" alt="License"></a></p>
+<p><a href="#getting-started"><strong>Getting Started</strong></a> | <a href="#pretrained-vlas"><strong>Pretrained VLAs</strong></a> | <a href="#installation"><strong>Installation</strong></a> | <a href="#fine-tuning-openvla-via-lora"><strong>Fine-Tuning OpenVLA via LoRA</strong></a> | <a href="#fully-fine-tuning-openvla"><strong>Fully Fine-Tuning OpenVLA</strong></a> |<br>
+<a href="#training-vlas-from-scratch"><strong>Training VLAs from Scratch</strong></a> | <a href="#evaluating-openvla"><strong>Evaluating OpenVLA</strong></a> | <a href="https://openvla.github.io/"><strong>Project Website</strong></a></p>
+<hr style="border: 2px solid gray;">
+<h2 id="latest-updates">Latest Updates </h2>
+<ul>
+<li>[2025-03-03] OFT (Optimized Fine-Tuning recipe for VLAs) was recently released! Compared to vanilla OpenVLA fine-tuning, OFT enables 25-50x faster inference speed, higher task success rates, multiple input images, and high-frequency bimanual robot control. Unlike FAST, OFT uses continuous actions for greater model quality. See project website <a href="https://openvla-oft.github.io/">here</a>.</li>
+<li>[2025-01-16] The FAST action tokenizer was recently released! Compared to vanilla OpenVLA-style 256-bin action discretization, FAST allows action chunks to be compressed into fewer tokens, speeding up inference by up to 15x when using discrete robot actions. See project website <a href="https://www.physicalintelligence.company/research/fast">here</a>.</li>
+<li>[2024-10-15] Added a <a href="#vla-performance-troubleshooting">VLA Performance Troubleshooting</a> section to the README with best practices for debugging poor VLA performance after fine-tuning.</li>
+<li>[2024-09-04] Added LIBERO simulation benchmark fine-tuning experiments to paper (see v2 on <a href="https://arxiv.org/abs/2406.09246">arXiv</a>);<br>
+added instructions for reproducing OpenVLA results in <a href="#libero-simulation-benchmark-evaluations">LIBERO Simulation Benchmark Evaluations</a> section</li>
+<li>[2024-08-14] Added new section, <a href="#evaluating-openvla">Evaluating OpenVLA</a>, with instructions for running BridgeData V2 WidowX robot evals</li>
+<li>[2024-07-08] Added new sections: <a href="#fine-tuning-openvla-via-lora">Fine-Tuning OpenVLA via LoRA</a>, <a href="#fully-fine-tuning-openvla">Fully Fine-Tuning OpenVLA</a></li>
+<li>[2024-06-13] Initial release</li>
+</ul>
+<hr style="border: 2px solid gray;">
+<p>A simple and scalable codebase for training and fine-tuning vision-language-action models (VLAs) for generalist robotic<br>
+manipulation:</p>
+<ul>
+<li><strong>Different Dataset Mixtures</strong>: We natively support arbitrary datasets in RLDS format, including arbitrary mixtures of<br>
+data from the <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment Dataset</a>.</li>
+<li><strong>Easy Scaling</strong>: Powered by PyTorch FSDP and Flash-Attention, we can quickly and efficiently train models from 1B -<br>
+34B parameters, with easily adaptable model architectures.</li>
+<li><strong>Native Fine-Tuning Support</strong>: Built-in support (with examples) for various forms of fine-tuning (full,<br>
+partial, LoRA).</li>
+</ul>
+<p>Built on top of <a href="https://github.com/TRI-ML/prismatic-vlms">Prismatic VLMs</a>.</p>
+<h2 id="getting-started">Getting Started </h2>
+<p>To get started with loading and running OpenVLA models for inference, we provide a lightweight interface that leverages<br>
+HuggingFace <code>transformers</code> AutoClasses, with minimal dependencies.</p>
+<p>For example, to load <code>openvla-7b</code> for zero-shot instruction following in the<br>
+<a href="https://rail-berkeley.github.io/bridgedata/">BridgeData V2 environments</a> with a WidowX robot:</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token comment"># Install minimal dependencies (`torch`, `transformers`, `timm`, `tokenizers`, ...)</span>
+<span class="token comment"># &gt; pip install -r https://raw.githubusercontent.com/openvla/openvla/main/requirements-min.txt</span>
+<span class="token keyword keyword-from">from</span> transformers <span class="token keyword keyword-import">import</span> AutoModelForVision2Seq<span class="token punctuation">,</span> AutoProcessor
+<span class="token keyword keyword-from">from</span> PIL <span class="token keyword keyword-import">import</span> Image
+
+<span class="token keyword keyword-import">import</span> torch
+
+<span class="token comment"># Load Processor &amp; VLA</span>
+processor <span class="token operator">=</span> AutoProcessor<span class="token punctuation">.</span>from_pretrained<span class="token punctuation">(</span><span class="token string">"openvla/openvla-7b"</span><span class="token punctuation">,</span> trust_remote_code<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">)</span>
+vla <span class="token operator">=</span> AutoModelForVision2Seq<span class="token punctuation">.</span>from_pretrained<span class="token punctuation">(</span>
+    <span class="token string">"openvla/openvla-7b"</span><span class="token punctuation">,</span> 
+    attn_implementation<span class="token operator">=</span><span class="token string">"flash_attention_2"</span><span class="token punctuation">,</span>  <span class="token comment"># [Optional] Requires `flash_attn`</span>
+    torch_dtype<span class="token operator">=</span>torch<span class="token punctuation">.</span>bfloat16<span class="token punctuation">,</span> 
+    low_cpu_mem_usage<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">,</span> 
+    trust_remote_code<span class="token operator">=</span><span class="token boolean">True</span>
+<span class="token punctuation">)</span><span class="token punctuation">.</span>to<span class="token punctuation">(</span><span class="token string">"cuda:0"</span><span class="token punctuation">)</span>
+
+<span class="token comment"># Grab image input &amp; format prompt</span>
+image<span class="token punctuation">:</span> Image<span class="token punctuation">.</span>Image <span class="token operator">=</span> get_from_camera<span class="token punctuation">(</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">)</span>
+prompt <span class="token operator">=</span> <span class="token string">"In: What action should the robot take to {&lt;INSTRUCTION&gt;}?\nOut:"</span>
+
+<span class="token comment"># Predict Action (7-DoF; un-normalize for BridgeData V2)</span>
+inputs <span class="token operator">=</span> processor<span class="token punctuation">(</span>prompt<span class="token punctuation">,</span> image<span class="token punctuation">)</span><span class="token punctuation">.</span>to<span class="token punctuation">(</span><span class="token string">"cuda:0"</span><span class="token punctuation">,</span> dtype<span class="token operator">=</span>torch<span class="token punctuation">.</span>bfloat16<span class="token punctuation">)</span>
+action <span class="token operator">=</span> vla<span class="token punctuation">.</span>predict_action<span class="token punctuation">(</span><span class="token operator">**</span>inputs<span class="token punctuation">,</span> unnorm_key<span class="token operator">=</span><span class="token string">"bridge_orig"</span><span class="token punctuation">,</span> do_sample<span class="token operator">=</span><span class="token boolean">False</span><span class="token punctuation">)</span>
+
+<span class="token comment"># Execute...</span>
+robot<span class="token punctuation">.</span>act<span class="token punctuation">(</span>action<span class="token punctuation">,</span> <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">)</span>
+</code></pre><p>We also provide an <a href="./vla-scripts/finetune.py">example script for fine-tuning OpenVLA models for new tasks and<br>
+embodiments</a>; this script supports different fine-tuning modes -- including (quantized)<br>
+low-rank adaptation (LoRA) supported by <a href="https://huggingface.co/docs/peft/en/index">HuggingFace's PEFT library</a>.</p>
+<p>For deployment, we provide a lightweight script for <a href="./vla-scripts/deploy.py">serving OpenVLA models over a REST API</a>,<br>
+providing an easy way to integrate OpenVLA models into existing robot control stacks,<br>
+removing any requirement for powerful on-device compute.</p>
+<h2 id="pretrained-vlas">Pretrained VLAs </h2>
+<p>We release two OpenVLA models trained as part of our work, with checkpoints, configs, and model cards available <a href="https://huggingface.co/openvla">on our<br>
+HuggingFace page</a>:</p>
+<ul>
+<li><a href="https://huggingface.co/openvla/openvla-7b"><code>openvla-7b</code></a>: The flagship model from our paper, trained from<br>
+the Prismatic <code>prism-dinosiglip-224px</code> VLM (based on a fused DINOv2 and SigLIP vision backbone, and Llama-2 LLM).<br>
+Trained on a large mixture of datasets from Open X-Embodiment spanning 970K trajectories<br>
+(<a href="./prismatic/vla/datasets/rlds/oxe/mixtures.py">mixture details - see "Open-X Magic Soup++"</a>).</li>
+<li><a href="https://huggingface.co/openvla/openvla-7b-v01"><code>openvla-v01-7b</code></a>: An early model used during development, trained from<br>
+the Prismatic <code>siglip-224px</code> VLM (singular SigLIP vision backbone, and a Vicuña v1.5 LLM). Trained on the same mixture<br>
+of datasets as <a href="https://github.com/octo-models/octo">Octo</a>, but for significantly fewer GPU hours than our final model<br>
+(<a href="./prismatic/vla/datasets/rlds/oxe/mixtures.py">mixture details - see "Open-X Magic Soup"</a>).</li>
+</ul>
+<p><strong>Explicit Notes on Model Licensing &amp; Commercial Use</strong>: While all code in this repository is released under an MIT<br>
+License, our pretrained models may inherit restrictions from the underlying base models we use. Specifically, both the<br>
+above models are derived from Llama-2, and as such are subject to the<br>
+<a href="https://ai.meta.com/llama/license/">Llama Community License</a>.</p>
+<hr>
+<h2 id="installation">Installation </h2>
+<blockquote>
+<p><strong>Note</strong>: These installation instructions are for full-scale pretraining (and distributed fine-tuning); if looking to<br>
+just run inference with OpenVLA models (or perform lightweight fine-tuning), see instructions above!</p>
+</blockquote>
+<p>This repository was built using Python 3.10, but should be backwards compatible with any Python &gt;= 3.8. We require<br>
+PyTorch 2.2.* -- installation instructions <a href="https://pytorch.org/get-started/locally/">can be found here</a>. The latest<br>
+version of this repository was developed and thoroughly tested with:</p>
+<ul>
+<li>PyTorch 2.2.0, torchvision 0.17.0, transformers 4.40.1, tokenizers 0.19.1, timm 0.9.10, and flash-attn 2.5.5</li>
+</ul>
+<p><strong>[5/21/24] Note</strong>: Following reported regressions and breaking changes in later versions of <code>transformers</code>, <code>timm</code>, and<br>
+<code>tokenizers</code> we explicitly pin the above versions of the dependencies. We are working on implementing thorough tests,<br>
+and plan on relaxing these constraints as soon as we can.</p>
+<p>Use the setup commands below to get started:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Create and activate conda environment</span>
+conda create <span class="token parameter variable">-n</span> openvla <span class="token assign-left variable">python</span><span class="token operator">=</span><span class="token number">3.10</span> <span class="token parameter variable">-y</span>
+conda activate openvla
+
+<span class="token comment"># Install PyTorch. Below is a sample command to do this, but you should check the following link</span>
+<span class="token comment"># to find installation instructions that are specific to your compute platform:</span>
+<span class="token comment"># https://pytorch.org/get-started/locally/</span>
+conda <span class="token function">install</span> pytorch torchvision torchaudio pytorch-cuda<span class="token operator">=</span><span class="token number">12.4</span> <span class="token parameter variable">-c</span> pytorch <span class="token parameter variable">-c</span> nvidia <span class="token parameter variable">-y</span>  <span class="token comment"># UPDATE ME!</span>
+
+<span class="token comment"># Clone and install the openvla repo</span>
+<span class="token function">git</span> clone https://github.com/openvla/openvla.git
+<span class="token builtin class-name">cd</span> openvla
+pip <span class="token function">install</span> <span class="token parameter variable">-e</span> <span class="token builtin class-name">.</span>
+
+<span class="token comment"># Install Flash Attention 2 for training (https://github.com/Dao-AILab/flash-attention)</span>
+<span class="token comment">#   =&gt;&gt; If you run into difficulty, try `pip cache remove flash_attn` first</span>
+pip <span class="token function">install</span> packaging ninja
+ninja --version<span class="token punctuation">;</span> <span class="token builtin class-name">echo</span> <span class="token variable">$?</span>  <span class="token comment"># Verify Ninja --&gt; should return exit code "0"</span>
+pip <span class="token function">install</span> <span class="token string">"flash-attn==2.5.5"</span> --no-build-isolation
+</code></pre><p>If you run into any problems during the installation process, please file a GitHub Issue.</p>
+<p><strong>Note:</strong> See <code>vla-scripts/</code> for full training and verification scripts for OpenVLA models. Note that <code>scripts/</code> is<br>
+mostly a holdover from the original (base) <code>prismatic-vlms</code> repository, with support for training and evaluating<br>
+visually-conditioned language models; while you can use this repo to train VLMs AND VLAs, note that trying to generate<br>
+language (via <code>scripts/generate.py</code>) with existing OpenVLA models will not work (as we only train current OpenVLA models<br>
+to generate actions, and actions alone).</p>
+<h2 id="fine-tuning-openvla-via-lora">Fine-Tuning OpenVLA via LoRA </h2>
+<p><strong>(2025-03-03 Update: We recommend trying the new OFT recipe for fine-tuning OpenVLA to produce faster and more successful policies. See project website <a href="https://openvla-oft.github.io/">here</a>.)</strong></p>
+<p>In this section, we discuss fine-tuning OpenVLA using Low-Rank Adaptation (LoRA) via the Hugging Face <code>transformers</code> library,<br>
+which is recommended if you do not have sufficient compute to fully fine-tune a 7B-parameter model. The main script for LoRA<br>
+fine-tuning is <code>vla-scripts/finetune.py</code>. (If you instead wish to do full fine-tuning, please see the<br>
+<a href="#fully-fine-tuning-openvla">Fully Fine-Tuning OpenVLA</a> section.)</p>
+<p>Below we show an example of how you can fine-tune the main OpenVLA checkpoint (<a href="https://huggingface.co/openvla/openvla-7b"><code>openvla-7b</code></a>)<br>
+via LoRA. Here we fine-tune on <a href="https://rail-berkeley.github.io/bridgedata/">BridgeData V2</a> using a single A100<br>
+GPU with 80 GB VRAM. (You can also fine-tune with a smaller GPU, as long as it has at least ~27 GB of memory,<br>
+by modifying the batch size.)</p>
+<p>First, download the BridgeData V2 dataset:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Change directory to your base datasets folder</span>
+<span class="token builtin class-name">cd</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO BASE DATASETS DIR<span class="token operator">&gt;</span>
+
+<span class="token comment"># Download the full dataset (124 GB)</span>
+<span class="token function">wget</span> <span class="token parameter variable">-r</span> <span class="token parameter variable">-nH</span> --cut-dirs<span class="token operator">=</span><span class="token number">4</span> <span class="token parameter variable">--reject</span><span class="token operator">=</span><span class="token string">"index.html*"</span> https://rail.eecs.berkeley.edu/datasets/bridge_release/data/tfds/bridge_dataset/
+
+<span class="token comment"># Rename the dataset to `bridge_orig` (NOTE: Omitting this step may lead to runtime errors later)</span>
+<span class="token function">mv</span> bridge_dataset bridge_orig
+</code></pre><p>Now, launch the LoRA fine-tuning script, as shown below. Note that <code>--batch_size==16</code> with <code>--grad_accumulation_steps==1</code><br>
+requires ~72 GB GPU memory. If you have a smaller GPU, you should reduce <code>--batch_size</code> and increase <code>--grad_accumulation_steps</code><br>
+to maintain an effective batch size that is large enough for stable training. If you have multiple GPUs and wish to train via<br>
+PyTorch Distributed Data Parallel (DDP), simply set <code>--nproc-per-node</code> in the <code>torchrun</code> command below to the number of available GPUs.</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>torchrun <span class="token parameter variable">--standalone</span> <span class="token parameter variable">--nnodes</span> <span class="token number">1</span> --nproc-per-node <span class="token number">1</span> vla-scripts/finetune.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--vla_path</span> <span class="token string">"openvla/openvla-7b"</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--data_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO BASE DATASETS DIR<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--dataset_name</span> bridge_orig <span class="token punctuation">\</span>
+  <span class="token parameter variable">--run_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO LOG/CHECKPOINT DIR<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--adapter_tmp_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO TEMPORARY DIR TO SAVE ADAPTER WEIGHTS<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--lora_rank</span> <span class="token number">32</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--batch_size</span> <span class="token number">16</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--grad_accumulation_steps</span> <span class="token number">1</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--learning_rate</span> 5e-4 <span class="token punctuation">\</span>
+  <span class="token parameter variable">--image_aug</span> <span class="token operator">&lt;</span>True or False<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_project</span> <span class="token operator">&lt;</span>PROJECT<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_entity</span> <span class="token operator">&lt;</span>ENTITY<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--save_steps</span> <span class="token operator">&lt;</span>NUMBER OF GRADIENT STEPS PER CHECKPOINT SAVE<span class="token operator">&gt;</span>
+</code></pre><p>Note: If you set <code>--image_aug==False</code> in the command above, you will observe nearly 100% <code>action_accuracy</code> in the training logs,<br>
+since the <a href="https://huggingface.co/openvla/openvla-7b"><code>openvla-7b</code></a> model is already pretrained (without augmentations) on a<br>
+superset of datasets that includes BridgeData V2.</p>
+<p>To LoRA fine-tune on a different dataset, you can download the dataset from the <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment (OXE)</a><br>
+mixture (see <a href="https://github.com/moojink/rlds_dataset_mod/blob/main/prepare_open_x.sh">this custom script</a> for an example of how to download datasets<br>
+from OXE). Alternatively, if you have a custom dataset that is not part of OXE, you can either (a) convert the dataset to the RLDS format which is<br>
+compatible with our fine-tuning script (see <a href="https://github.com/kpertsch/rlds_dataset_builder">this repo</a> for instructions on this), or (b) use your own<br>
+custom PyTorch Dataset wrapper (see comments in <code>vla-scripts/finetune.py</code> for instructions). We recommend option (a) for most users; the RLDS dataset and<br>
+dataloader are tested more extensively since we used these for all of our pretraining and fine-tuning experiments.</p>
+<p>For option (a), after you converted your dataset to RLDS, you need to register it with our data loader, by registering a dataset<br>
+config <a href="prismatic/vla/datasets/rlds/oxe/configs.py#L54">here</a> and a dataset transform function <a href="prismatic/vla/datasets/rlds/oxe/transforms.py#L828">here</a>.</p>
+<p>Once you have integrated your new dataset, you can launch LoRA fine-tuning with the same <code>vla-scripts/finetune.py</code> script above. If you run into any issues,<br>
+please visit the <a href="#vla-troubleshooting">VLA Troubleshooting</a> section or search for a similar issue in the <a href="https://github.com/openvla/openvla/issues?q=">OpenVLA GitHub Issues page</a><br>
+(including "Closed" issues). If you cannot find a similar issue there, feel free to create a new issue.</p>
+<h2 id="fully-fine-tuning-openvla">Fully Fine-Tuning OpenVLA </h2>
+<p><strong>(2025-03-03 Update: We recommend trying the new OFT recipe for fine-tuning OpenVLA to produce faster and more successful policies. See project website <a href="https://openvla-oft.github.io/">here</a>.)</strong></p>
+<p>In this section, we discuss <ins>fully fine-tuning</ins> OpenVLA (all 7.5 billion parameters) via native PyTorch Fully Sharded Data Parallel (FSDP)<br>
+using the <a href="https://github.com/TRI-ML/prismatic-vlms">Prismatic VLMs</a> training script. Full fine-tuning is more advanced/involved and is only recommended<br>
+if you have sufficient compute (e.g., a full node of 8 A100 GPUs) and if LoRA fine-tuning is insufficient for your use case (e.g., if the fine-tuning distribution<br>
+varies drastically from the pretraining distribution). Otherwise, we recommend that you try parameter-efficient fine-tuning via LoRA, which is described in the<br>
+<a href="#fine-tuning-openvla-via-lora">Fine-Tuning OpenVLA via LoRA</a> section.</p>
+<p>For full fine-tuning, you will need to download <a href="https://huggingface.co/openvla/openvla-7b-prismatic">a different version of the OpenVLA model checkpoint</a> that is compatible<br>
+with the Prismatic VLMs codebase, which we built on top of to develop the OpenVLA model. You can download this Prismatic-compatible OpenVLA checkpoint using the git commands below<br>
+(alternatively, you can download via the <a href="https://huggingface.co/docs/huggingface_hub/main/en/guides/cli">Hugging Face CLI</a>):</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Change directory to your base model checkpoints folder</span>
+<span class="token builtin class-name">cd</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO BASE MODEL CHECKPOINTS DIR<span class="token operator">&gt;</span>
+
+<span class="token comment"># Download checkpoint (30 GB) -- may take a few minutes</span>
+<span class="token function">git</span> clone git@hf.co:openvla/openvla-7b-prismatic
+
+<span class="token comment"># If the command above did not download the full checkpoint,</span>
+<span class="token comment"># manually fetch it via git Large File Storage (LFS)</span>
+<span class="token comment"># Note: You may have to configure an SSH key for this to work</span>
+<span class="token builtin class-name">cd</span> openvla-7b-prismatic
+<span class="token function">git</span> lfs fetch <span class="token parameter variable">--all</span>
+</code></pre><p>We show how you can fully fine-tune OpenVLA on <a href="https://rail-berkeley.github.io/bridgedata/">BridgeData V2</a> using a single node with 8 GPUs. If you wish to<br>
+use a different number of GPUs (or nodes), you can modify the VLA training configuration in <a href="prismatic/conf/vla.py"><code>prismatic/conf/vla.py</code></a>.</p>
+<p>Download the BridgeData V2 dataset:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Change directory to your base datasets folder</span>
+<span class="token builtin class-name">cd</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO BASE DATASETS DIR<span class="token operator">&gt;</span>
+
+<span class="token comment"># Download the full dataset (124 GB)</span>
+<span class="token function">wget</span> <span class="token parameter variable">-r</span> <span class="token parameter variable">-nH</span> --cut-dirs<span class="token operator">=</span><span class="token number">4</span> <span class="token parameter variable">--reject</span><span class="token operator">=</span><span class="token string">"index.html*"</span> https://rail.eecs.berkeley.edu/datasets/bridge_release/data/tfds/bridge_dataset/
+
+<span class="token comment"># Rename the dataset to `bridge_orig` (NOTE: Omitting this step may lead to runtime errors later)</span>
+<span class="token function">mv</span> bridge_dataset bridge_orig
+</code></pre><p>Next, create a <a href="https://huggingface.co/docs/hub/en/security-tokens">Hugging Face user access token</a> and copy the token value (a string that starts with<br>
+<code>hf_...</code>) into a file named <code>.hf_token</code> at the root directory of this repo (<code>openvla/.hf_token</code>).</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Go to openvla root directory</span>
+<span class="token builtin class-name">cd</span> openvla
+
+<span class="token comment"># Copy HF token value into token file. Replace "hf_..." with your own token value!</span>
+<span class="token comment"># See: https://huggingface.co/docs/hub/en/security-tokens</span>
+<span class="token builtin class-name">echo</span> hf_<span class="token punctuation">..</span>. <span class="token operator">&gt;&gt;</span><span class="token operator">&gt;</span> .hf_token
+</code></pre><p>Now, launch the training script. If you wish to use a different number of nodes or GPUs, modify the VLA training configuration in<br>
+<a href="prismatic/conf/vla.py"><code>prismatic/conf/vla.py</code></a> and then change the <code>--nnodes</code> and <code>--nproc-per-node</code> arguments below accordingly.</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>torchrun <span class="token parameter variable">--standalone</span> <span class="token parameter variable">--nnodes</span> <span class="token number">1</span> --nproc-per-node <span class="token number">8</span> vla-scripts/train.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO openvla/openvla-7b-prismatic CHECKPOINT FILE: step-295000-epoch-40-loss<span class="token operator">=</span><span class="token number">0.2200</span>.pt<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--vla.type</span> prism-dinosiglip-224px+mx-bridge <span class="token punctuation">\</span>
+  <span class="token parameter variable">--data_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO BASE DATASETS DIR<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--run_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO LOG/CHECKPOINT DIR<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--run_id</span> <span class="token operator">&lt;</span>OPTIONAL RUN ID FOR WANDB LOGGING<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--image_aug</span> <span class="token operator">&lt;</span>True or False<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_project</span> <span class="token operator">&lt;</span>PROJECT<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_entity</span> <span class="token operator">&lt;</span>ENTITY<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--save_interval</span> <span class="token operator">&lt;</span>NUMBER OF GRADIENT STEPS PER CHECKPOINT SAVE<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--is_resume</span> False
+</code></pre><p>Note that the <code>--is_resume</code> argument is set to <code>False</code> above since we are fine-tuning a pretrained checkpoint rather than resuming a paused training run.</p>
+<p>If your training run gets paused and you wish to resume from the latest checkpoint, change <code>--pretrained_checkpoint</code> to the latest checkpoint path,<br>
+and then set <code>--is_resume==True</code> and specify <code>--resume_step</code> and <code>--resume_epoch</code> as the step and epoch number, respectively. For example, if you wish to<br>
+resume training from a checkpoint named <code>step-010000-epoch-20-loss=0.0160.pt</code>, you would set <code>is_resume==True</code>, <code>resume_step==10000</code>, and <code>resume_epoch==20</code>.</p>
+<p>Note: If you run the BridgeData V2 fine-tuning command above, you should observe nearly 100% Action Token Accuracy in the training logs, since the<br>
+<a href="https://huggingface.co/openvla/openvla-7b"><code>openvla-7b</code></a> model is already pretrained on a superset of datasets that includes BridgeData V2.</p>
+<p>To fully fine-tune OpenVLA on a different dataset, you can download the dataset from the <a href="https://robotics-transformer-x.github.io/">Open X-Embodiment (OXE)</a><br>
+mixture (see <a href="https://github.com/moojink/rlds_dataset_mod/blob/main/prepare_open_x.sh">this custom script</a> for an example of how to download datasets from OXE).<br>
+Alternatively, if you have a custom dataset that is not part of OXE, you can convert the dataset to the RLDS format, which is compatible with our fine-tuning script<br>
+(see <a href="https://github.com/kpertsch/rlds_dataset_builder">this repo</a> for instructions on this). After downloading/converting the dataset, you will need to modify the following files:</p>
+<ul>
+<li><a href="prismatic/conf/vla.py"><code>prismatic/conf/vla.py</code></a>: Add a new training configuration by creating an experiment class, and then register it in the <code>VLARegistry</code> at the bottom of the file.
+<ul>
+<li>Make sure to create a new unique <code>vla_id</code> for your fine-tuning run, and adjust some configuration variables as needed – e.g., <code>expected_world_size</code> (number of GPUs),<br>
+<code>per_device_batch_size</code> (batch size per GPU), <code>global_batch_size</code> (total batch size), <code>shuffle_buffer_size</code> (number of samples in shuffle buffer per GPU), etc. See comments<br>
+under the <code>VLAConfig</code> class at the top of the file to understand the purpose of each variable.</li>
+</ul>
+</li>
+<li><a href="prismatic/vla/datasets/rlds/oxe/mixtures.py"><code>prismatic/vla/datasets/rlds/oxe/mixtures.py</code></a>: Define a new mixture for your fine-tuning mixture in the <code>OXE_NAMED_MIXTURES</code> dictionary.</li>
+<li><a href="prismatic/vla/datasets/rlds/oxe/transforms.py"><code>prismatic/vla/datasets/rlds/oxe/transforms.py</code></a>: Define a new dataset transform function for your fine-tuning dataset, and add it to the<br>
+<code>OXE_STANDARDIZATION_TRANSFORMS</code> registry at the bottom of the file.</li>
+<li><a href="prismatic/vla/datasets/rlds/oxe/configs.py"><code>prismatic/vla/datasets/rlds/oxe/configs.py</code></a>: Add a new configuration specifying your fine-tuning dataset's observation and action spaces<br>
+to the <code>OXE_DATASET_CONFIGS</code> dictionary.</li>
+</ul>
+<p>After completing the steps above, you can start full fine-tuning using the <code>vla-scripts/train.py</code> script. Make sure to set the <code>--vla.type</code> argument to the new <code>vla_id</code> that you added in <code>prismatic/conf/vla.py</code>.</p>
+<p>When you are finished with fine-tuning, you will need to convert the final model checkpoint to a version that is<br>
+compatible with the Hugging Face <code>transformers</code> library. See the <a href="#converting-prismatic-models-to-hugging-face">Converting Prismatic Models to Hugging Face</a> section for instructions.</p>
+<p>If you run into any issues, please visit the <a href="#vla-troubleshooting">VLA Troubleshooting</a> section or search for a similar issue in the<br>
+<a href="https://github.com/openvla/openvla/issues?q=">OpenVLA GitHub Issues page</a> (including "Closed" issues). If you cannot find a similar issue there, feel free to create a new issue.</p>
+<h3 id="converting-prismatic-models-to-hugging-face">Converting Prismatic Models to Hugging Face </h3>
+<p>If you have used the Prismatic VLMs codebase to train your model (e.g., if you did full fine-tuning of OpenVLA on a<br>
+new dataset), you will need to convert the final checkpoint to a version that is compatible with Hugging Face<br>
+<code>transformers</code> AutoClasses. We discuss how to do so in this section.</p>
+<p>Let's say your training run directory is <code>PRISMATIC_RUN_DIR</code> (e.g., <code>prism-dinosiglip-224px+mx-oxe-magic-soup-plus+n8+b32+x7</code>).<br>
+Inside this directory, there should be a directory called <code>checkpoints</code> which contains saved model checkpoints (e.g.,<br>
+<code>step-295000-epoch-40-loss=0.2200.pt</code>). The Prismatic-to-Hugging-Face conversion script<br>
+(<a href="vla-scripts/extern/convert_openvla_weights_to_hf.py">convert_openvla_weights_to_hf.py</a>) expects a checkpoint file<br>
+named <code>latest-checkpoint.pt</code>. Therefore, you should first create a symbolic link called <code>latest-checkpoint.pt</code> that<br>
+points to the checkpoint file that you wish to convert:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Go to your Prismatic training run's `checkpoints` directory</span>
+<span class="token builtin class-name">cd</span> PRISMATIC_RUN_DIR/checkpoints
+
+<span class="token comment"># Create symbolic link pointing to your checkpoint file</span>
+<span class="token function">ln</span> <span class="token parameter variable">-s</span> <span class="token operator">&lt;</span>YOUR CHECKPOINT FILENAME<span class="token operator">&gt;</span> latest-checkpoint.pt
+</code></pre><p>Then, launch the conversion script to convert the checkpoint from the Prismatic VLMs format to the Hugging Face format:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>python vla-scripts/extern/convert_openvla_weights_to_hf.py <span class="token punctuation">\</span>
+    <span class="token parameter variable">--openvla_model_path_or_id</span> <span class="token operator">&lt;</span>PRISMATIC_RUN_DIR<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+    <span class="token parameter variable">--output_hf_model_local_path</span> <span class="token operator">&lt;</span>OUTPUT DIR FOR CONVERTED CHECKPOINT<span class="token operator">&gt;</span>
+</code></pre><p>The command above will save the HF-compatible checkpoint in <code>output_hf_model_local_path</code>. Now you can load the checkpoint<br>
+with HF AutoClasses as normal, as shown below. Note that there is an additional necessary step to register the OpenVLA model<br>
+to HF AutoClasses before loading it because you are loading a locally saved checkpoint rather than one that is pushed to the<br>
+HF Hub (see <a href="https://huggingface.co/docs/transformers/en/custom_models#registering-a-model-with-custom-code-to-the-auto-classes">here</a><br>
+for details).</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token keyword keyword-import">import</span> torch
+<span class="token keyword keyword-from">from</span> transformers <span class="token keyword keyword-import">import</span> AutoConfig<span class="token punctuation">,</span> AutoImageProcessor<span class="token punctuation">,</span> AutoModelForVision2Seq<span class="token punctuation">,</span> AutoProcessor
+
+<span class="token keyword keyword-from">from</span> prismatic<span class="token punctuation">.</span>extern<span class="token punctuation">.</span>hf<span class="token punctuation">.</span>configuration_prismatic <span class="token keyword keyword-import">import</span> OpenVLAConfig
+<span class="token keyword keyword-from">from</span> prismatic<span class="token punctuation">.</span>extern<span class="token punctuation">.</span>hf<span class="token punctuation">.</span>modeling_prismatic <span class="token keyword keyword-import">import</span> OpenVLAForActionPrediction
+<span class="token keyword keyword-from">from</span> prismatic<span class="token punctuation">.</span>extern<span class="token punctuation">.</span>hf<span class="token punctuation">.</span>processing_prismatic <span class="token keyword keyword-import">import</span> PrismaticImageProcessor<span class="token punctuation">,</span> PrismaticProcessor
+
+<span class="token comment"># Register OpenVLA model to HF AutoClasses (not needed if you pushed model to HF Hub)</span>
+AutoConfig<span class="token punctuation">.</span>register<span class="token punctuation">(</span><span class="token string">"openvla"</span><span class="token punctuation">,</span> OpenVLAConfig<span class="token punctuation">)</span>
+AutoImageProcessor<span class="token punctuation">.</span>register<span class="token punctuation">(</span>OpenVLAConfig<span class="token punctuation">,</span> PrismaticImageProcessor<span class="token punctuation">)</span>
+AutoProcessor<span class="token punctuation">.</span>register<span class="token punctuation">(</span>OpenVLAConfig<span class="token punctuation">,</span> PrismaticProcessor<span class="token punctuation">)</span>
+AutoModelForVision2Seq<span class="token punctuation">.</span>register<span class="token punctuation">(</span>OpenVLAConfig<span class="token punctuation">,</span> OpenVLAForActionPrediction<span class="token punctuation">)</span>
+
+<span class="token comment"># Load Processor &amp; VLA</span>
+processor <span class="token operator">=</span> AutoProcessor<span class="token punctuation">.</span>from_pretrained<span class="token punctuation">(</span><span class="token string">"&lt;PATH TO CONVERTED CHECKPOINT DIR&gt;"</span><span class="token punctuation">,</span> trust_remote_code<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">)</span>
+vla <span class="token operator">=</span> AutoModelForVision2Seq<span class="token punctuation">.</span>from_pretrained<span class="token punctuation">(</span>
+    <span class="token string">"&lt;PATH TO CONVERTED CHECKPOINT DIR&gt;"</span><span class="token punctuation">,</span>
+    attn_implementation<span class="token operator">=</span><span class="token string">"flash_attention_2"</span><span class="token punctuation">,</span>  <span class="token comment"># [Optional] Requires `flash_attn`</span>
+    torch_dtype<span class="token operator">=</span>torch<span class="token punctuation">.</span>bfloat16<span class="token punctuation">,</span>
+    low_cpu_mem_usage<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">,</span>
+    trust_remote_code<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">,</span>
+<span class="token punctuation">)</span><span class="token punctuation">.</span>to<span class="token punctuation">(</span><span class="token string">"cuda:0"</span><span class="token punctuation">)</span>
+
+<span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>
+</code></pre><h2 id="training-vlas-from-scratch">Training VLAs from Scratch </h2>
+<p>We provide full instructions and configurations for training VLA models on (arbitrary subsets of) the<br>
+<a href="https://robotics-transformer-x.github.io/">Open X-Embodiment (OXE) Dataset</a>. If you run in to any issues with<br>
+the following, see <a href="#vla-troubleshooting">VLA Troubleshooting</a> below (or file a GitHub Issue).</p>
+<h3 id="vla-pretraining-datasets">VLA Pretraining Datasets </h3>
+<p>We download and preprocess individual datasets from Open X-Embodiment in <a href="https://github.com/google-research/rlds">RLDS format</a> following<br>
+<a href="https://github.com/moojink/rlds_dataset_mod/blob/main/prepare_open_x.sh">this custom script</a>. See<br>
+<a href="./prismatic/vla/datasets/rlds/oxe/mixtures.py">mixtures.py</a> for the full list of component datasets (and mixture<br>
+weights) we use to train <code>openvla-7b</code>.</p>
+<ul>
+<li><strong>Important</strong>: For the BridgeData V2 component, the version in OXE is out of date (as of 12/20/2023). Instead,<br>
+you should download the dataset from the <a href="https://rail.eecs.berkeley.edu/datasets/bridge_release/data/tfds/bridge_dataset/">official website</a> and place it under the subdirectory <code>bridge_orig/</code>.<br>
+Replace any reference to <code>bridge</code> in the OXE code with <code>bridge_orig</code>.</li>
+</ul>
+<h3 id="vla-configuration--training-script">VLA Configuration &amp; Training Script </h3>
+<p>The entry point for VLA training is <a href="vla-scripts/train.py"><code>vla-scripts/train.py</code></a>. We use<br>
+<a href="https://pypi.org/project/draccus"><code>draccus</code></a> to provide a modular, dataclass-based interface for specifying VLA<br>
+training configurations; existing VLA configurations are in <a href="prismatic/conf/vla.py"><code>prismatic/conf/vla.py</code></a>. You can<br>
+add your own training configuration and refer to it using the <code>--vla.type</code> command line argument.</p>
+<p>We use PyTorch Fully Sharded Data Parallel (FSDP) to distribute training across GPUs. Launch training via <code>torchrun</code>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Train VLA on BridgeData V2 with the Prismatic DINO-SigLIP 224px Backbone on a Single Node (w/ 8 GPUs)</span>
+torchrun <span class="token parameter variable">--standalone</span> <span class="token parameter variable">--nnodes</span> <span class="token number">1</span> --nproc-per-node <span class="token number">8</span> vla-scripts/train.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--vla.type</span> <span class="token string">"prism-dinosiglip-224px+mx-bridge"</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--data_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO OXE DATA ROOT<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--run_root_dir</span> <span class="token operator">&lt;</span><span class="token environment constant">PATH</span> TO LOG/CHECKPOINT ROOT<span class="token operator">&gt;</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_project</span> <span class="token string">"&lt;PROJECT&gt;"</span> <span class="token punctuation">\</span>
+  <span class="token parameter variable">--wandb_entity</span> <span class="token string">"&lt;ENTITY&gt;"</span>
+</code></pre><h3 id="vla-troubleshooting">VLA Troubleshooting </h3>
+<p>The following are a list of known problems and corresponding fixes:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>FileNotFoundError: Failed to construct dataset <span class="token string">"fractal20220817_data"</span>, builder_kwargs <span class="token string">"{'data_dir': '/path/to/processed/datasets/'}"</span><span class="token builtin class-name">:</span> Could not load dataset info from fractal20220817_data/0.1.0/dataset_info.json
+</code></pre><ul>
+<li><strong>Fix</strong>: Downgrade <code>tensorflow-datasets</code> via <code>pip install tensorflow-datasets==4.9.3</code>.</li>
+</ul>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>AttributeError: <span class="token string">'DLataset'</span> object has no attribute <span class="token string">'traj_map'</span><span class="token builtin class-name">.</span> Did you mean: <span class="token string">'flat_map'</span>?
+</code></pre><ul>
+<li><strong>Fix</strong>: Upgrade <code>dlimp</code> to the newest version. You may have to <code>--force-reinstall</code> like so:<br>
+<code>pip install --no-deps --force-reinstall git+https://github.com/moojink/dlimp_openvla</code></li>
+</ul>
+<hr>
+<h2 id="evaluating-openvla">Evaluating OpenVLA </h2>
+<h3 id="bridgedata-v2-widowx-evaluations">BridgeData V2 WidowX Evaluations </h3>
+<h4 id="setup">Setup </h4>
+<p>Clone the <a href="https://github.com/rail-berkeley/bridge_data_robot">BridgeData V2 WidowX controller repo</a> and install the <code>widowx_envs</code> package:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone https://github.com/rail-berkeley/bridge_data_robot.git
+<span class="token builtin class-name">cd</span> bridge_data_robot
+pip <span class="token function">install</span> <span class="token parameter variable">-e</span> widowx_envs
+</code></pre><p>Additionally, install the <a href="https://github.com/youliangtan/edgeml"><code>edgeml</code></a> library:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone https://github.com/youliangtan/edgeml.git
+<span class="token builtin class-name">cd</span> edgeml
+pip <span class="token function">install</span> <span class="token parameter variable">-e</span> <span class="token builtin class-name">.</span>
+</code></pre><p>Follow the instructions in the <code>bridge_data_robot</code> README to create the Bridge WidowX Docker container.</p>
+<h4 id="launching-bridgedata-v2-evaluations">Launching BridgeData V2 Evaluations </h4>
+<p>There are multiple ways to run BridgeData V2 evaluations. We describe the server-client method below.</p>
+<p>In one Terminal window (e.g., in tmux), start the WidowX Docker container:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">cd</span> bridge_data_robot
+./generate_usb_config.sh
+<span class="token assign-left variable">USB_CONNECTOR_CHART</span><span class="token operator">=</span><span class="token variable"><span class="token variable">$(</span><span class="token builtin class-name">pwd</span><span class="token variable">)</span></span>/usb_connector_chart.yml <span class="token function">docker</span> compose up <span class="token parameter variable">--build</span> robonet
+</code></pre><p>In a second Terminal window, run the WidowX robot server:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">cd</span> bridge_data_robot
+<span class="token function">docker</span> compose <span class="token builtin class-name">exec</span> robonet <span class="token function">bash</span> <span class="token parameter variable">-lic</span> <span class="token string">"widowx_env_service --server"</span>
+</code></pre><p>In a third Terminal window, run the OpenVLA policy evaluation script:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">cd</span> openvla
+python experiments/robot/bridge/run_bridgev2_eval.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--model_family</span> openvla <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> openvla/openvla-7b
+</code></pre><p>If you run into an error such as <code>ModuleNotFoundError: No module named 'moviepy.editor'</code>, you can work around it by fixing the<br>
+moviepy version to an older version, v1.0.3, in the bridge_data_robot repo's requirements.txt file<br>
+<a href="https://github.com/rail-berkeley/bridge_data_robot/blob/main/widowx_envs/requirements.txt">here</a>. I.e., simply replace <code>moviepy</code><br>
+with <code>moviepy==1.0.3</code> in the requirements.txt file. Then, go back to the first step above and restart the WidowX Docker container;<br>
+it should be rebuilt with the older moviepy version.</p>
+<h3 id="libero-simulation-benchmark-evaluations">LIBERO Simulation Benchmark Evaluations </h3>
+<p>In the <a href="https://arxiv.org/abs/2406.09246">updated OpenVLA paper (v2)</a>, we discuss fine-tuning OpenVLA<br>
+on a simulated benchmark, <a href="https://libero-project.github.io/main.html">LIBERO</a>, in Appendix E.<br>
+Please see the paper for details, such as how we modify the provided demonstration datasets to<br>
+improve the overall performance of all methods.</p>
+<p>We copy the results to the section below and then discuss how to reproduce the results for OpenVLA.</p>
+<h4 id="openvla-fine-tuning-results">OpenVLA Fine-Tuning Results </h4>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>LIBERO-Spatial</th>
+<th>LIBERO-Object</th>
+<th>LIBERO-Goal</th>
+<th>LIBERO-Long</th>
+<th>Average</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diffusion Policy from scratch</td>
+<td>78.3 ± 1.1%</td>
+<td><strong>92.5 ± 0.7%</strong></td>
+<td>68.3 ± 1.2%</td>
+<td>50.5 ± 1.3%</td>
+<td>72.4 ± 0.7%</td>
+</tr>
+<tr>
+<td>Octo fine-tuned</td>
+<td>78.9 ± 1.0%</td>
+<td>85.7 ± 0.9%</td>
+<td><strong>84.6 ± 0.9%</strong></td>
+<td>51.1 ± 1.3%</td>
+<td>75.1 ± 0.6%</td>
+</tr>
+<tr>
+<td>OpenVLA fine-tuned (ours)</td>
+<td><strong>84.7 ± 0.9%</strong></td>
+<td>88.4 ± 0.8%</td>
+<td>79.2 ± 1.0%</td>
+<td><strong>53.7 ± 1.3%</strong></td>
+<td><strong>76.5 ± 0.6%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Each success rate is the average over 3 random seeds x 500 rollouts each (10 tasks x 50 rollouts per task).</p>
+<h4 id="libero-setup">LIBERO Setup </h4>
+<p>Clone and install the <a href="https://github.com/Lifelong-Robot-Learning/LIBERO">LIBERO repo</a>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone https://github.com/Lifelong-Robot-Learning/LIBERO.git
+<span class="token builtin class-name">cd</span> LIBERO
+pip <span class="token function">install</span> <span class="token parameter variable">-e</span> <span class="token builtin class-name">.</span>
+</code></pre><p>Additionally, install other required packages:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">cd</span> openvla
+pip <span class="token function">install</span> <span class="token parameter variable">-r</span> experiments/robot/libero/libero_requirements.txt
+</code></pre><p>(Optional) To download the modified versions of the LIBERO datasets that we used in our fine-tuning<br>
+experiments, run the command below. This will download the LIBERO-Spatial, LIBERO-Object, LIBERO-Goal,<br>
+and LIBERO-10 datasets in RLDS data format (~10 GB total). You can use these to fine-tune OpenVLA or<br>
+train other methods. This step is optional since we provide pretrained OpenVLA checkpoints below.<br>
+(Also, you can find the script we used to generate the modified datasets in raw HDF5 format<br>
+<a href="experiments/robot/libero/regenerate_libero_dataset.py">here</a> and the code we used to convert these<br>
+datasets to the RLDS format <a href="https://github.com/moojink/rlds_dataset_builder">here</a>.)</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone git@hf.co:datasets/openvla/modified_libero_rlds
+</code></pre><h4 id="launching-libero-evaluations">Launching LIBERO Evaluations </h4>
+<p>We fine-tuned OpenVLA via LoRA (r=32) on four LIBERO task suites independently: LIBERO-Spatial, LIBERO-Object, LIBERO-Goal, and LIBERO-10 (also called LIBERO-Long).<br>
+The four checkpoints are available on Hugging Face:</p>
+<ul>
+<li><a href="https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial">openvla/openvla-7b-finetuned-libero-spatial</a></li>
+<li><a href="https://huggingface.co/openvla/openvla-7b-finetuned-libero-object">openvla/openvla-7b-finetuned-libero-object</a></li>
+<li><a href="https://huggingface.co/openvla/openvla-7b-finetuned-libero-goal">openvla/openvla-7b-finetuned-libero-goal</a></li>
+<li><a href="https://huggingface.co/openvla/openvla-7b-finetuned-libero-10">openvla/openvla-7b-finetuned-libero-10</a></li>
+</ul>
+<p>To start evaluation with one of these checkpoints, run one of the commands below. Each will automatically download the appropriate checkpoint listed above.</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token comment"># Launch LIBERO-Spatial evals</span>
+python experiments/robot/libero/run_libero_eval.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--model_family</span> openvla <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> openvla/openvla-7b-finetuned-libero-spatial <span class="token punctuation">\</span>
+  <span class="token parameter variable">--task_suite_name</span> libero_spatial <span class="token punctuation">\</span>
+  <span class="token parameter variable">--center_crop</span> True
+
+<span class="token comment"># Launch LIBERO-Object evals</span>
+python experiments/robot/libero/run_libero_eval.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--model_family</span> openvla <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> openvla/openvla-7b-finetuned-libero-object <span class="token punctuation">\</span>
+  <span class="token parameter variable">--task_suite_name</span> libero_object <span class="token punctuation">\</span>
+  <span class="token parameter variable">--center_crop</span> True
+
+<span class="token comment"># Launch LIBERO-Goal evals</span>
+python experiments/robot/libero/run_libero_eval.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--model_family</span> openvla <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> openvla/openvla-7b-finetuned-libero-goal <span class="token punctuation">\</span>
+  <span class="token parameter variable">--task_suite_name</span> libero_goal <span class="token punctuation">\</span>
+  <span class="token parameter variable">--center_crop</span> True
+
+<span class="token comment"># Launch LIBERO-10 (LIBERO-Long) evals</span>
+python experiments/robot/libero/run_libero_eval.py <span class="token punctuation">\</span>
+  <span class="token parameter variable">--model_family</span> openvla <span class="token punctuation">\</span>
+  <span class="token parameter variable">--pretrained_checkpoint</span> openvla/openvla-7b-finetuned-libero-10 <span class="token punctuation">\</span>
+  <span class="token parameter variable">--task_suite_name</span> libero_10 <span class="token punctuation">\</span>
+  <span class="token parameter variable">--center_crop</span> True
+</code></pre><p>Notes:</p>
+<ul>
+<li>The evaluation script will run 500 trials by default (10 tasks x 50 episodes each). You can modify the number of<br>
+trials per task by setting <code>--num_trials_per_task</code>. You can also change the random seed via <code>--seed</code>.</li>
+<li><strong>NOTE: Setting <code>--center_crop True</code> is important</strong> because we fine-tuned OpenVLA with random crop augmentations<br>
+(we took a random crop with 90% area in every training sample, so at test time we simply take the center 90% crop).</li>
+<li>The evaluation script logs results locally. You can also log results in Weights &amp; Biases<br>
+by setting <code>--use_wandb True</code> and specifying <code>--wandb_project &lt;PROJECT&gt;</code> and <code>--wandb_entity &lt;ENTITY&gt;</code>.</li>
+<li>The results reported in our paper were obtained using <strong>Python 3.10.13, PyTorch 2.2.0, transformers 4.40.1, and<br>
+flash-attn 2.5.5</strong> on an <strong>NVIDIA A100 GPU</strong>, averaged over three random seeds. Please stick to these package versions.<br>
+Note that results may vary slightly if you use a different GPU for evaluation due to GPU nondeterminism in large models<br>
+(though we have tested that results were consistent across different machines with A100 GPUs).</li>
+</ul>
+<p>Please file a GitHub Issue if you run into any problems.</p>
+<hr>
+<h2 id="repository-structure">Repository Structure </h2>
+<p>High-level overview of repository/project file-tree:</p>
+<ul>
+<li><code>prismatic</code> - Package source; provides core utilities for model loading, training, data preprocessing, etc.</li>
+<li><code>vla-scripts/</code> - Core scripts for training, fine-tuning, and deploying VLAs.</li>
+<li><code>experiments/</code> - Code for evaluating OpenVLA policies in robot environments.</li>
+<li><code>LICENSE</code> - All code is made available under the MIT License; happy hacking!</li>
+<li><code>Makefile</code> - Top-level Makefile (by default, supports linting - checking &amp; auto-fix); extend as needed.</li>
+<li><code>pyproject.toml</code> - Full project configuration details (including dependencies), as well as tool configurations.</li>
+<li><code>README.md</code> - You are here!</li>
+</ul>
+<hr>
+<h1 id="vla-performance-troubleshooting">VLA Performance Troubleshooting </h1>
+<p>In this section we cover best practices for debugging poor VLA performance after fine-tuning on your target domain robot dataset.</p>
+<p><strong>Note</strong>: OpenVLA typically requires fine-tuning on a small demonstration dataset (~100 demos) from your target domain robot. Out-of-the-box, it only works well on domains from the training dataset.</p>
+<p><strong>Sanity checks</strong>:</p>
+<ul>
+<li>replay the actions from a demonstration from your fine-tuning dataset and make sure that the robot can execute the task successfully (this ensures that your data collection pipeline is correct)</li>
+<li>once you fine-tuned a model, load the model in your inference pipeline (as if you would run it to control the robot), but feed images from the fine-tuning dataset into the model (pretending they come from the robot) and verify that you can reproduce the token accuracies / L1 errors from training (this ensures that your inference pipeline is correct)</li>
+</ul>
+<p><strong>Best practices for fine-tuning data collection</strong>:<br>
+If your setup passed the above two sanity checks, the issue may not be in model training, but in the data you fine-tuned the model with. Some best practices for data collection:</p>
+<ul>
+<li><em>Collect at a control frequency around 5-10Hz.</em> OpenVLA is not trained with action chunking, empirically the model struggles with high-frequency data. If your robot setup uses a high-frequency controller (eg 50 Hz), consider downsampling your actions to 5Hz. Verify first that your robot can still solve the task when using 5Hz actions (ie repeat sanity check (1) above with 5Hz actions)</li>
+<li><em>Avoid pauses / small actions during data collection.</em> Because OpenVLA is trained without action chunking, the model can be sensitive to idle actions in the fine-tuning data. If your data contains steps in which the robot barely moves, the model may "get stuck" in these steps at inference time. Try to collect fine-tuning demonstrations with continuous, slow movement.</li>
+<li><em>Ensure sufficient data coverage.</em> If you plan to test the model with some variation, e.g. different initial positions of objects, make sure that your fine-tuning data contains sufficient diversity of such conditions as well, e.g. shows demonstrations with diverse initial conditions.</li>
+<li><em>Use consistent task strategies during data collection.</em> This is not a hard constraint, but may make your life easier. Try to demonstrate tasks in consistent ways, e.g. approach objects from the same side, perform sub-steps in the same order even if they could be performed in arbitrary sequences. Being consistent gives you a less multi-modal fine-tuning dataset, which makes the modeling problem easier.</li>
+</ul>
+<hr>
+<h4 id="citation">Citation </h4>
+<p>If you find our code or models useful in your work, please cite <a href="https://arxiv.org/abs/2406.09246">our paper</a>:</p>
+<pre data-role="codeBlock" data-info="bibtex" class="language-bibtex bibtex"><code>@article{kim24openvla,
+    title={OpenVLA: An Open-Source Vision-Language-Action Model},
+    author={{Moo Jin} Kim and Karl Pertsch and Siddharth Karamcheti and Ted Xiao and Ashwin Balakrishna and Suraj Nair and Rafael Rafailov and Ethan Foster and Grace Lam and Pannag Sanketi and Quan Vuong and Thomas Kollar and Benjamin Burchfiel and Russ Tedrake and Dorsa Sadigh and Sergey Levine and Percy Liang and Chelsea Finn},
+    journal = {arXiv preprint arXiv:2406.09246},
+    year={2024}
+} 
+</code></pre>
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
